@@ -1,0 +1,10 @@
+[project]
+name = "api-to-api-exp"
+version = "0.1.0"
+description = ""
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi[standard]>=0.127.1",
+    "httpx>=0.28.1",
+]
